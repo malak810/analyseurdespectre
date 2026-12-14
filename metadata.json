@@ -1,0 +1,6 @@
+{
+  "name": "SpectrumLab — Signal Sampling & Aliasing Workbench",
+  "description": "Interactive DSP spectrum analyzer for analog signal sampling, spectral replication, aliasing detection, and ideal low-pass filter reconstruction.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
